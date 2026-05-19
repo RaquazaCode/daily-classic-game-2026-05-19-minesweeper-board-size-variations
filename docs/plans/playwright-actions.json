@@ -1,0 +1,74 @@
+[
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1135,
+    "mouse_y": 655,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "right_mouse_button"
+    ],
+    "mouse_x": 1135,
+    "mouse_y": 392,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1135,
+    "mouse_y": 304,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1310,
+    "mouse_y": 304,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1398,
+    "mouse_y": 304,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1116,
+    "mouse_y": 620,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "right_mouse_button"
+    ],
+    "mouse_x": 916,
+    "mouse_y": 319,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 1417,
+    "mouse_y": 319,
+    "frames": 4
+  },
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 765,
+    "mouse_y": 569,
+    "frames": 4
+  }
+]

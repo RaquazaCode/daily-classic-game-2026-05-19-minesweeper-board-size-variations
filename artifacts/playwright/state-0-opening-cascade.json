@@ -1,0 +1,103 @@
+{
+  "mode": "running",
+  "message": "Round 1/3: Rookie Sweep",
+  "score": 624,
+  "flags_remaining": 9,
+  "safe_cells_remaining": 14,
+  "cleared_rounds": 0,
+  "round": {
+    "index": 1,
+    "total": 3,
+    "label": "Rookie Sweep",
+    "rows": 8,
+    "cols": 8,
+    "mines": 10
+  },
+  "board_origin": "row 0 is top, col 0 is left",
+  "total_time_seconds": 0.9,
+  "round_time_seconds": 0.9,
+  "transition_seconds_remaining": 0,
+  "flag_mode": false,
+  "board": [
+    [
+      "0",
+      "0",
+      "0",
+      "1",
+      "1",
+      "H",
+      "1",
+      "1"
+    ],
+    [
+      "0",
+      "1",
+      "1",
+      "2",
+      "F",
+      "H",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "1",
+      "H",
+      "2",
+      "1",
+      "4",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "1",
+      "1",
+      "1",
+      "0",
+      "2",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "1",
+      "2",
+      "2",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "H",
+      "H",
+      "H",
+      "H",
+      "H"
+    ],
+    [
+      "0",
+      "0",
+      "1",
+      "H",
+      "H",
+      "H",
+      "H",
+      "H"
+    ]
+  ]
+}
